@@ -1,0 +1,73 @@
+model,question_name,sql_prompt,run,status,tools_called,total_tokens,completion_tokens,prompt_tokens,time_seconds,completion_tokens/second,validation_score,total_cost_usd,tps_score
+gpt-4.1,no_tools_question1,Base Prompt,1,OK,[],2086,130,1956.0,2.234053600000152,58.19018845384513,0.61,0.020859999999999997,58.19018845384513
+gpt-4.1,no_tools_question1,GPT Prompt,1,CRASHED,,0,0,,3.14162959999976,0.0,0.0,0.0,0.0
+gpt-4.1,no_tools_question1,Multi prompt,1,OK,[],2174,112,2062.0,1.4875351000000592,75.29234100089171,0.65,0.02174,75.29234100089171
+gpt-4.1,no_tools_question1,gemini prompt,1,OK,[],2150,122,2028.0,1.6499736999999186,73.94057250731089,0.615,0.0215,73.94057250731089
+gpt-4.1,no_tools_question2,Base Prompt,1,OK,[],2046,93,1953.0,1.7211740000002465,54.03288685512719,0.575,0.02046,54.03288685512719
+gpt-4.1,no_tools_question2,GPT Prompt,1,FAILED,,0,0,,1.307930099999794,0.0,0.0,0.0,0.0
+gpt-4.1,no_tools_question2,Multi prompt,1,OK,[],2142,83,2059.0,1.495292900000095,55.507519630431425,0.595,0.021419999999999998,55.507519630431425
+gpt-4.1,no_tools_question2,gemini prompt,1,OK,[],2138,113,2025.0,1.7119615000001431,66.00615726462922,0.54,0.02138,66.00615726462922
+gpt-4.1,no_tools_question3,Base Prompt,1,OK,[],2052,102,1950.0,1.722057400000267,59.23147509483957,0.55,0.020519999999999997,59.23147509483957
+gpt-4.1,no_tools_question3,GPT Prompt,1,FAILED,,0,0,,1.373543300000165,0.0,0.0,0.0,0.0
+gpt-4.1,no_tools_question3,Multi prompt,1,OK,[],2157,101,2056.0,1.8550217000001794,54.44680242823587,0.555,0.02157,54.44680242823587
+gpt-4.1,no_tools_question3,gemini prompt,1,OK,[],2126,104,2022.0,2.5958873000004132,40.0633725508744,0.535,0.021259999999999998,40.0633725508744
+gpt-4.1,sql_question1,Base Prompt,1,OK,['base_execute_sql'],4153,127,4026.0,2.6959772000000157,47.107223310345226,0.0,0.04153,47.107223310345226
+gpt-4.1,sql_question1,GPT Prompt,1,FAILED,,0,0,,1.6364892999999938,0.0,0.0,0.0,0.0
+gpt-4.1,sql_question1,Multi prompt,1,OK,['multi_execute_sql'],4351,116,4235.0,2.6266059000004134,44.16345824852588,0.0,0.04350999999999999,44.16345824852588
+gpt-4.1,sql_question1,gemini prompt,1,OK,['gemini_execute_sql'],4335,141,4194.0,3.2419554999996762,43.492268786543825,1.0,0.04335,43.492268786543825
+gpt-4.1,sql_question2,Base Prompt,1,OK,['base_execute_sql'],6233,140,6093.0,3.1430717000002915,44.54241371585224,0.0,0.062329999999999997,44.54241371585224
+gpt-4.1,sql_question2,GPT Prompt,1,FAILED,,0,0,,1.4056296999997357,0.0,0.0,0.0,0.0
+gpt-4.1,sql_question2,Multi prompt,1,OK,['multi_execute_sql'],4481,180,4301.0,2.6818867000001774,67.11692928712763,1.0,0.044809999999999996,67.11692928712763
+gpt-4.1,sql_question2,gemini prompt,1,OK,['gemini_execute_sql'],6491,165,6326.0,3.001351599999907,54.97523182555656,1.0,0.06491,54.97523182555656
+gpt-4.1,sql_question3,Base Prompt,1,OK,['base_execute_sql'],4009,50,3959.0,1.7188998999999967,29.088372161753046,1.0,0.040089999999999994,29.088372161753046
+gpt-4.1,sql_question3,GPT Prompt,1,FAILED,,0,0,,1.5946693999999297,0.0,0.0,0.0,0.0
+gpt-4.1,sql_question3,Multi prompt,1,OK,['multi_execute_sql'],4221,50,4171.0,1.8149923999999373,27.548324720258734,1.0,0.04221,27.548324720258734
+gpt-4.1,sql_question3,gemini prompt,1,OK,['gemini_execute_sql'],4160,53,4107.0,1.756284599999617,30.177341417223357,1.0,0.0416,30.177341417223357
+gpt-4.1,viz_question1,Base Prompt,1,OK,['vega_plot'],4385,250,4135.0,3.0959994999998344,80.74936704609073,1.0,0.04384999999999999,80.74936704609073
+gpt-4.1,viz_question1,GPT Prompt,1,FAILED,,0,0,,1.2109906999999112,0.0,0.0,0.0,0.0
+gpt-4.1,viz_question1,Multi prompt,1,OK,"['multi_execute_sql', 'vega_plot']",7310,365,6945.0,5.498892500000238,66.37700227818314,1.0,0.0731,66.37700227818314
+gpt-4.1,viz_question1,gemini prompt,1,OK,['vega_plot'],4530,246,4284.0,4.251814000000195,57.857657931412035,1.0,0.04529999999999999,57.857657931412035
+gpt-4.1,viz_question2,Base Prompt,1,OK,['base_execute_sql'],4260,136,4124.0,2.58674770000016,52.57567253272965,0.0,0.0426,52.57567253272965
+gpt-4.1,viz_question2,GPT Prompt,1,FAILED,,0,0,,1.1788064000002123,0.0,0.0,0.0,0.0
+gpt-4.1,viz_question2,Multi prompt,1,OK,['multi_execute_sql'],4481,136,4345.0,2.909593700000187,46.74192138922739,0.0,0.044809999999999996,46.74192138922739
+gpt-4.1,viz_question2,gemini prompt,1,OK,['gemini_execute_sql'],4434,153,4281.0,2.894064999999955,52.86681536178433,0.0,0.04434,52.86681536178433
+gpt-4.1,viz_question3,Base Prompt,1,OK,['base_execute_sql'],4134,117,4017.0,2.1108807999999044,55.42709943640839,0.0,0.041339999999999995,55.42709943640839
+gpt-4.1,viz_question3,GPT Prompt,1,FAILED,,0,0,,1.1450222999997095,0.0,0.0,0.0,0.0
+gpt-4.1,viz_question3,Multi prompt,1,OK,['multi_execute_sql'],4355,115,4240.0,2.544256199999836,45.199850549644886,0.0,0.04355,45.199850549644886
+gpt-4.1,viz_question3,gemini prompt,1,OK,['gemini_execute_sql'],4301,118,4183.0,2.4049910999997337,49.064630634189484,0.0,0.04301,49.064630634189484
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question1,Base Prompt,1,OK,[],2947,184,2763.0,5.400015400000029,34.07397690013977,0.555,0.0014735000000000002,34.07397690013977
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question1,GPT Prompt,1,FAILED,,0,0,,2.6584861000001183,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question1,Multi prompt,1,OK,[],3113,161,2952.0,4.539007899999888,35.470306187394826,0.585,0.0015565000000000002,35.470306187394826
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question1,gemini prompt,1,OK,[],3036,153,2883.0,4.041623800000252,37.85607161161077,0.605,0.0015180000000000003,37.85607161161077
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question2,Base Prompt,1,OK,[],2891,134,2757.0,3.8101306999997178,35.169397207295255,0.525,0.0014455000000000002,35.169397207295255
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question2,GPT Prompt,1,FAILED,,0,0,,1.1645168000000012,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question2,Multi prompt,1,OK,[],3060,114,2946.0,3.968876100000216,28.723496810594263,0.53,0.0015300000000000003,28.723496810594263
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question2,gemini prompt,1,OK,[],2991,114,2877.0,4.762822900000174,23.935385042344496,0.55,0.0014955000000000003,23.935385042344496
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question3,Base Prompt,1,OK,[],2902,147,2755.0,5.952605400000266,24.69506881809996,0.475,0.0014510000000000002,24.69506881809996
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question3,GPT Prompt,1,FAILED,,0,0,,1.3755903000001126,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question3,Multi prompt,1,OK,['multi_execute_sql'],6777,361,6416.0,9.461996,38.152626570546005,0.5,0.0033885000000000005,38.152626570546005
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,no_tools_question3,gemini prompt,1,OK,"['gemini_execute_sql', 'vega_plot']",10651,720,9931.0,16.903122200000325,42.59568093283891,0.51,0.005325500000000001,42.59568093283891
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question1,Base Prompt,1,OK,"['base_execute_sql', 'vega_plot']",45441,1289,44152.0,27.418547000000217,47.011973318644124,0.5,0.022720500000000005,47.011973318644124
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question1,GPT Prompt,1,FAILED,,0,0,,1.4308884000001854,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question1,Multi prompt,1,OK,"['multi_execute_sql', 'vega_plot']",13884,814,13070.0,15.838771499999893,51.39287475673258,0.0,0.006942000000000001,51.39287475673258
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question1,gemini prompt,1,OK,"['gemini_execute_sql', 'vega_plot']",11243,1116,10127.0,18.535393399999975,60.209134811241796,1.0,0.005621500000000001,60.209134811241796
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question2,Base Prompt,1,OK,['base_execute_sql'],9076,369,8707.0,8.976682900000014,41.10649825895035,1.0,0.004538,41.10649825895035
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question2,GPT Prompt,1,FAILED,,0,0,,1.3575357999998232,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question2,Multi prompt,1,OK,['multi_execute_sql'],9785,407,9378.0,10.006512500000099,40.67351137571616,1.0,0.004892500000000001,40.67351137571616
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question2,gemini prompt,1,OK,['gemini_execute_sql'],9454,370,9084.0,9.832852500000172,37.62895863636656,1.0,0.004727000000000001,37.62895863636656
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question3,Base Prompt,1,OK,['base_execute_sql'],5749,126,5623.0,4.788671499999964,26.3120992951805,1.0,0.0028745000000000003,26.3120992951805
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question3,GPT Prompt,1,FAILED,,0,0,,1.1730787999999848,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question3,Multi prompt,1,OK,['multi_execute_sql'],6117,116,6001.0,4.193991099999948,27.65861854117941,1.0,0.0030585000000000005,27.65861854117941
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,sql_question3,gemini prompt,1,OK,['gemini_execute_sql'],6010,139,5871.0,5.004425000000083,27.775418754401894,1.0,0.0030050000000000003,27.775418754401894
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question1,Base Prompt,1,OK,"['base_execute_sql', 'vega_plot']",13463,895,12568.0,23.18793689999984,38.597655490429,1.0,0.006731500000000001,38.597655490429
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question1,GPT Prompt,1,FAILED,,0,0,,1.3037061999998514,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question1,Multi prompt,1,OK,"['multi_execute_sql', 'vega_plot']",10429,730,9699.0,16.450466199999937,44.375642071469244,0.0,0.005214500000000001,44.375642071469244
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question1,gemini prompt,1,OK,"['gemini_execute_sql', 'vega_plot']",16528,1663,14865.0,26.506321299999854,62.73975106458885,0.0,0.008264,62.73975106458885
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question2,Base Prompt,1,OK,['vega_plot'],6236,409,5827.0,9.902122399999826,41.30427634382779,1.0,0.0031180000000000005,41.30427634382779
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question2,GPT Prompt,1,FAILED,,0,0,,1.2122407000001658,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question2,Multi prompt,1,OK,"['multi_execute_sql', 'vega_plot']",11328,777,10551.0,18.87824150000006,41.158494555756036,1.0,0.005664000000000001,41.158494555756036
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question2,gemini prompt,1,OK,"['gemini_execute_sql', 'vega_plot']",11506,944,10562.0,22.597969599999942,41.773664480016045,1.0,0.005753000000000001,41.773664480016045
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question3,Base Prompt,1,OK,"['base_execute_sql', 'vega_plot']",10185,804,9381.0,17.19769670000005,46.75044652927259,1.0,0.005092500000000001,46.75044652927259
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question3,GPT Prompt,1,FAILED,,0,0,,2.0226095999996687,0.0,0.0,0.0,0.0
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question3,Multi prompt,1,OK,"['multi_execute_sql', 'vega_plot']",10695,826,9869.0,15.293033599999944,54.01152064427577,1.0,0.005347500000000001,54.01152064427577
+vertex/Google/Gemini-2.5-Flash-Lite/2.5-flash-lite,viz_question3,gemini prompt,1,OK,"['gemini_execute_sql', 'vega_plot']",10571,828,9743.0,16.667683900000156,49.676968015933646,1.0,0.005285500000000001,49.676968015933646

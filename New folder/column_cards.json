@@ -1,0 +1,429 @@
+[
+  {
+    "table": "model_data",
+    "column": "AppliesToClass",
+    "meaning": "The Applies To Class of the Adaptive Model Rule with which the model is associated.",
+    "type": "object",
+    "example": "Data-Decision-Request-Customer"
+  },
+  {
+    "table": "model_data",
+    "column": "ModelID",
+    "meaning": "A unique identifier for each model.",
+    "type": "object",
+    "example": "0008d4e8-6bae-568b-8efc-ae56bde41216"
+  },
+  {
+    "table": "model_data",
+    "column": "TotalPredictors",
+    "meaning": "The number of all predictors for each model.",
+    "type": "uint16",
+    "example": "155"
+  },
+  {
+    "table": "model_data",
+    "column": "Application",
+    "meaning": "The application associated with the model.",
+    "type": "object",
+    "example": "PegaRULES"
+  },
+  {
+    "table": "model_data",
+    "column": "Performance",
+    "meaning": "The performance of each ADM model.",
+    "type": "float64",
+    "example": 0.619121
+  },
+  {
+    "table": "model_data",
+    "column": "PerformanceError",
+    "meaning": "Error metric quantifying deviations in model performance.",
+    "type": "float32",
+    "example": "0.0"
+  },
+  {
+    "table": "model_data",
+    "column": "ResponseCount",
+    "meaning": "The number of all responses for each model.",
+    "type": "float32",
+    "example": "147454.0"
+  },
+  {
+    "table": "model_data",
+    "column": "Configuration",
+    "meaning": "The name of the Adaptive Model Rule with which the model is associated.",
+    "type": "object",
+    "example": "Default_Inbound_Model"
+  },
+  {
+    "table": "model_data",
+    "column": "FactoryUpdateTime",
+    "meaning": "The time when the model factory was last updated.",
+    "type": "datetime64[ns]",
+    "example": "2023-03-20 02:16:41.231000"
+  },
+  {
+    "table": "model_data",
+    "column": "Channel",
+    "meaning": "The channel of interaction (web, email, etc.) the model applies to.",
+    "type": "object",
+    "example": "AnonMOB"
+  },
+  {
+    "table": "model_data",
+    "column": "Name",
+    "meaning": "The default model identifier. When the context of the models is different from the default hierarchy, this property contains the context values in the JSON format.",
+    "type": "object",
+    "example": "FundInvestServ"
+  },
+  {
+    "table": "model_data",
+    "column": "Direction",
+    "meaning": "Indicates the prediction direction or type (e.g., positive/negative outcome).",
+    "type": "object",
+    "example": "Inbound"
+  },
+  {
+    "table": "model_data",
+    "column": "SnapshotTime",
+    "meaning": "The time when the snapshot was taken.",
+    "type": "datetime64[ns]",
+    "example": "2023-03-20 05:00:01.292000"
+  },
+  {
+    "table": "model_data",
+    "column": "InsName",
+    "meaning": "The name of the instance where the model is hosted.",
+    "type": "object",
+    "example": "0008D4E8-6BAE-568B-8EFC-AE56BDE41216!20230320T050001.292 GMT!PEGARULES"
+  },
+  {
+    "table": "model_data",
+    "column": "SaveDateTime",
+    "meaning": "The date and time when the model data was saved.",
+    "type": "datetime64[ns]",
+    "example": "2023-03-20 05:00:46.506000"
+  },
+  {
+    "table": "model_data",
+    "column": "Group",
+    "meaning": "Defines a grouping or segment for the model context.",
+    "type": "object",
+    "example": "Funds"
+  },
+  {
+    "table": "model_data",
+    "column": "Negatives",
+    "meaning": "The number of negative responses for each model.",
+    "type": "float32",
+    "example": "142168.0"
+  },
+  {
+    "table": "model_data",
+    "column": "ActivePredictors",
+    "meaning": "The number of active predictors for each model.",
+    "type": "uint16",
+    "example": "20"
+  },
+  {
+    "table": "model_data",
+    "column": "Positives",
+    "meaning": "The number of positive responses for each model.",
+    "type": "float32",
+    "example": "5286.0"
+  },
+  {
+    "table": "model_data",
+    "column": "InsKey",
+    "meaning": "A unique key for the model instance.",
+    "type": "object",
+    "example": "DATA-DECISION-ADM-MODELSNAPSHOT 0008D4E8-6BAE-568B-8EFC-AE56BDE41216!20230320T050001.292 GMT!PEGARULES"
+  },
+  {
+    "table": "model_data",
+    "column": "ModelVersion",
+    "meaning": "A unique identifier for the model version.",
+    "type": "object",
+    "example": "4c5207a3-9c87-5dd2-b47c-79f3729cf952"
+  },
+  {
+    "table": "model_data",
+    "column": "CommitDateTime",
+    "meaning": "The date and time when the model data was committed.",
+    "type": "datetime64[ns]",
+    "example": "2023-03-20 05:00:46.517000"
+  },
+  {
+    "table": "model_data",
+    "column": "Modeldata",
+    "meaning": "Serialized or raw data representing the model.",
+    "type": "object",
+    "example": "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"
+  },
+  {
+    "table": "model_data",
+    "column": "Issue",
+    "meaning": "Represents the default scenario or problem the model addresses.",
+    "type": "object",
+    "example": "Sales"
+  },
+  {
+    "table": "model_data",
+    "column": "Treatment",
+    "meaning": "Represents an action or variant applied in the model's context.",
+    "type": "object",
+    "example": "AnonMOBFundInvestServ_lainat1_B"
+  },
+  {
+    "table": "model_data",
+    "column": "ModelTechnique",
+    "meaning": "The Adaptive Model technique: Bayesian or Gradient boosting.",
+    "type": "float64",
+    "example": NaN
+  },
+  {
+    "table": "model_data",
+    "column": "LastUpdate",
+    "meaning": "Timestamp of the last update for the model.",
+    "type": "datetime64[ns]",
+    "example": "NaT"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinResponseCountPercentage",
+    "meaning": "The percentage of responses falling under a particular bin for a predictor that is measured for each model.",
+    "type": "float32",
+    "example": "0.14"
+  },
+  {
+    "table": "predictor_data",
+    "column": "Contents",
+    "meaning": "The overall range of the predictor.",
+    "type": "object",
+    "example": "Range : [-0.59, 0.13]"
+  },
+  {
+    "table": "predictor_data",
+    "column": "ZRatio",
+    "meaning": "The number of standard deviations in the behavior of the predictor bin differs from the overall behavior.",
+    "type": "float64",
+    "example": -5.267437
+  },
+  {
+    "table": "predictor_data",
+    "column": "ModelID",
+    "meaning": "A unique identifier for each model.",
+    "type": "object",
+    "example": "0008d4e8-6bae-568b-8efc-ae56bde41216"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinType",
+    "meaning": "The type of bin: Equibehavior, Missing, or Residual.",
+    "type": "object",
+    "example": "EQUIBEHAVIOR"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinSymbol",
+    "meaning": "The actual range of the bin.",
+    "type": "object",
+    "example": "<-0.42"
+  },
+  {
+    "table": "predictor_data",
+    "column": "PredictorName",
+    "meaning": "The name of the predictor.",
+    "type": "object",
+    "example": "Classifier"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinPositivesPercentage",
+    "meaning": "The percentage of positive responses in the bin out of all responses for the predictor.",
+    "type": "float32",
+    "example": "0.03"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinNegativesPercentage",
+    "meaning": "The percentage of negative responses in the bin out of all responses for the predictor.",
+    "type": "float32",
+    "example": "0.14"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinNegatives",
+    "meaning": "The number of negative responses for the predictor in the bin.",
+    "type": "float32",
+    "example": "321.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "Type",
+    "meaning": "The type of predictor: numeric or symbolic.",
+    "type": "object",
+    "example": "numeric"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinLowerBound",
+    "meaning": "The lower bound of the bin. Applies to numeric predictors.",
+    "type": "float32",
+    "example": "-7.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "Performance",
+    "meaning": "The performance of the predictor.",
+    "type": "float64",
+    "example": 0.6304
+  },
+  {
+    "table": "predictor_data",
+    "column": "PerformanceError",
+    "meaning": "Error associated with predictor performance measurement.",
+    "type": "float64",
+    "example": 0.0
+  },
+  {
+    "table": "predictor_data",
+    "column": "ResponseCount",
+    "meaning": "The number of responses for the predictor for each model.",
+    "type": "float32",
+    "example": "238131.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinIndex",
+    "meaning": "An index assigned to a predictor bin entry.",
+    "type": "uint16",
+    "example": "1"
+  },
+  {
+    "table": "predictor_data",
+    "column": "Lift",
+    "meaning": "Behavior in the predictor bin divided by the overall behavior.",
+    "type": "float64",
+    "example": 0.240109
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinUpperBound",
+    "meaning": "The upper bound of the bin. Applies to numeric predictors.",
+    "type": "float32",
+    "example": "-0.42"
+  },
+  {
+    "table": "predictor_data",
+    "column": "FeatureImportance",
+    "meaning": "The importance of the predictor to the Adaptive Model.",
+    "type": "float64",
+    "example": 0.0
+  },
+  {
+    "table": "predictor_data",
+    "column": "SnapshotTime",
+    "meaning": "The time when the snapshot was taken.",
+    "type": "datetime64[ns]",
+    "example": "2023-09-15 05:00:01.207000"
+  },
+  {
+    "table": "predictor_data",
+    "column": "InsName",
+    "meaning": "The name of the instance where the predictor is hosted.",
+    "type": "object",
+    "example": "0008D4E8-6BAE-568B-8EFC-AE56BDE41216!20230915T050001.207 GMT!CLASSIFIER!1"
+  },
+  {
+    "table": "predictor_data",
+    "column": "TotalBins",
+    "meaning": "The number of bins for the predictor for each model.",
+    "type": "uint16",
+    "example": "26"
+  },
+  {
+    "table": "predictor_data",
+    "column": "SaveDateTime",
+    "meaning": "The date and time when the predictor data was saved.",
+    "type": "datetime64[ns]",
+    "example": "2023-09-15 05:00:50.902000"
+  },
+  {
+    "table": "predictor_data",
+    "column": "Negatives",
+    "meaning": "The number of negative responses for the predictor for each model.",
+    "type": "float32",
+    "example": "228948.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "Positives",
+    "meaning": "The number of positive responses for the predictor for each model.",
+    "type": "float32",
+    "example": "9183.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "GroupIndex",
+    "meaning": "\tAn index of the predictor group that the predictor belongs to. It indicates which other predictors this predictor correlates with.",
+    "type": "uint32",
+    "example": "0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "EntryType",
+    "meaning": "\tAn indication whether it is an active or inactive predictor. Active predictors are the ones that are used by the model.",
+    "type": "object",
+    "example": "Classifier"
+  },
+  {
+    "table": "predictor_data",
+    "column": "InsKey",
+    "meaning": "A unique key for the predictor instance.",
+    "type": "object",
+    "example": "DATA-DECISION-ADM-PREDICTORBINNINGSNAPSHOT 0008D4E8-6BAE-568B-8EFC-AE56BDE41216!20230915T050001.207 GMT!CLASSIFIER!1"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinPositives",
+    "meaning": "The number of positive responses for the predictor in the bin.",
+    "type": "float32",
+    "example": "3.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinResponseCount",
+    "meaning": "The total number of responses for the predictor in the bin that is measured for each model.",
+    "type": "float32",
+    "example": "324.0"
+  },
+  {
+    "table": "predictor_data",
+    "column": "CommitDateTime",
+    "meaning": "The date and time when the predictor data was committed.",
+    "type": "datetime64[ns]",
+    "example": "2023-09-15 05:00:50.905000"
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinPropensity",
+    "meaning": "Propensity score for the bin (if available).",
+    "type": "float64",
+    "example": 0.009259259259259259
+  },
+  {
+    "table": "predictor_data",
+    "column": "BinAdjustedPropensity",
+    "meaning": "Adjusted propensity score for the bin (if available).",
+    "type": "float64",
+    "example": 0.010769230769230769
+  },
+  {
+    "table": "predictor_data",
+    "column": "PredictorCategory",
+    "meaning": "Category of the predictor, if categorical.",
+    "type": "object",
+    "example": null
+  }
+]
